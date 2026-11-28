@@ -1,0 +1,18 @@
+{
+  "name": "BOP Studio — Laporan Operasional",
+  "short_name": "BOP Studio",
+  "description": "Aplikasi Desktop Penyusunan Surat, Rincian Struk, dan Lampiran Foto Bantuan Operasional",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1d1d1f",
+  "theme_color": "#0A84FF",
+  "orientation": "landscape",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%230A84FF'/%3E%3Cstop offset='55%25' stop-color='%233657E3'/%3E%3Cstop offset='100%25' stop-color='%234B32C3'/%3E%3C/linearGradient%3E%3ClinearGradient id='bd' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2334C759'/%3E%3Cstop offset='100%25' stop-color='%23248A3D'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='16' y='16' width='480' height='480' rx='108' fill='url(%23bg)'/%3E%3Crect x='136' y='88' width='248' height='316' rx='26' fill='%23ffffff' fill-opacity='0.28' transform='rotate(-6 260 246)'/%3E%3Cpath d='M152 96h156l64 64v224a24 24 0 0 1-24 24H152a24 24 0 0 1-24-24V120a24 24 0 0 1 24-24z' fill='%23ffffff'/%3E%3Cpath d='M308 96v44a20 20 0 0 0 20 20h44z' fill='%23D8DFEC'/%3E%3Crect x='164' y='144' width='104' height='14' rx='7' fill='%230A84FF'/%3E%3Crect x='164' y='170' width='168' height='8' rx='4' fill='%23C7D0E0'/%3E%3Crect x='164' y='198' width='78' height='62' rx='10' fill='%23EBF3FF'/%3E%3Ccircle cx='186' cy='218' r='7' fill='%230A84FF'/%3E%3Cpath d='M172 248l18-18 14 12 12-10 18 16z' fill='%235AC8FA'/%3E%3Crect x='254' y='198' width='78' height='62' rx='10' fill='%23F4F6FA'/%3E%3Cline x1='266' y1='216' x2='320' y2='216' stroke='%238E8E93' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='266' y1='230' x2='308' y2='230' stroke='%23AEAEB2' stroke-width='5' stroke-linecap='round'/%3E%3Cline x1='266' y1='244' x2='316' y2='244' stroke='%230A84FF' stroke-width='5' stroke-linecap='round'/%3E%3Crect x='164' y='282' width='140' height='10' rx='5' fill='%23D1D6E2'/%3E%3Crect x='164' y='304' width='110' height='10' rx='5' fill='%23D1D6E2'/%3E%3Ccircle cx='356' cy='364' r='56' fill='url(%23bd)' stroke='%23ffffff' stroke-width='6'/%3E%3Cpath d='M332 365l16 16 34-36' fill='none' stroke='%23ffffff' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
